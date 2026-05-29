@@ -16,7 +16,7 @@ import pandas as pd
 import numpy as np
 from urllib.parse import urlparse, parse_qs
 
-PORT = 8081
+PORT = int(os.environ.get('PORT', 8081))
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PUBLIC_DIR = os.path.join(BASE_DIR, 'dashboard', 'public')
 
