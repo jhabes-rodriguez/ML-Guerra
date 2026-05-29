@@ -1,0 +1,3984 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_6f35bb647dacafaea2cbb833c5e7adb4 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-ant-path@1.1.2/dist/leaflet-ant-path.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_6f35bb647dacafaea2cbb833c5e7adb4" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_6f35bb647dacafaea2cbb833c5e7adb4 = L.map(
+                "map_6f35bb647dacafaea2cbb833c5e7adb4",
+                {
+                    center: [32.0, 44.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0532203079ebe46a5e139d4f818893a8 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_0532203079ebe46a5e139d4f818893a8.addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_9a71758a53d9706a919bc7c09c27971d = L.marker(
+                [39.1138, 48.0679],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_3d7375d2f95fa2fef606f8c6a406a5b6 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(267.75deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_63ed335af3fc1c5740e57a06cc508f5e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_25925eb1d43f652fd9cffa2323f37086 = $(`<div id="html_25925eb1d43f652fd9cffa2323f37086" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>TAH1113</b><br>TIPO: Turkey<br>VEL: 803 KM/H</div></div>`)[0];
+                popup_63ed335af3fc1c5740e57a06cc508f5e.setContent(html_25925eb1d43f652fd9cffa2323f37086);
+            
+        
+
+        marker_9a71758a53d9706a919bc7c09c27971d.bindPopup(popup_63ed335af3fc1c5740e57a06cc508f5e)
+        ;
+
+        
+    
+    
+                marker_9a71758a53d9706a919bc7c09c27971d.setIcon(div_icon_3d7375d2f95fa2fef606f8c6a406a5b6);
+            
+    
+            ant_path_b4ab193cdcb6804ac838d0aac9481411 = L.polyline.antPath(
+              [[39.1138, 48.0679], [39.019935735109904, 45.74699212932536]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_a50d42bc5d74e123f0d33b3f0c4dfdcf = L.marker(
+                [32.0319, 35.0342],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_9a2253bcc5a89ed18d9ee8a44a8e483c = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(126.72deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_bfd8bb9056c28bfff490c5b3b9533c6e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eae6eb9f047e75c0ef0cb56ef4a13381 = $(`<div id="html_eae6eb9f047e75c0ef0cb56ef4a13381" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>4XCNZ</b><br>TIPO: Israel<br>VEL: 427 KM/H</div></div>`)[0];
+                popup_bfd8bb9056c28bfff490c5b3b9533c6e.setContent(html_eae6eb9f047e75c0ef0cb56ef4a13381);
+            
+        
+
+        marker_a50d42bc5d74e123f0d33b3f0c4dfdcf.bindPopup(popup_bfd8bb9056c28bfff490c5b3b9533c6e)
+        ;
+
+        
+    
+    
+                marker_a50d42bc5d74e123f0d33b3f0c4dfdcf.setIcon(div_icon_9a2253bcc5a89ed18d9ee8a44a8e483c);
+            
+    
+            ant_path_cea0d773d4a9c8cfe89dfa3176a5f174 = L.polyline.antPath(
+              [[32.0319, 35.0342], [31.45411823893398, 35.937177081977495]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_105c9e26178a7c87e76fc17eac171508 = L.marker(
+                [32.0085, 34.881],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_268d59aa7cdce22ae31becdc52a6c4ba = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(30.94deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_9ca85dcd976b8db25f8f5043c767f2e3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b20bbef5ee5550aa30a8e4f4d48260c = $(`<div id="html_1b20bbef5ee5550aa30a8e4f4d48260c" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ELY289</b><br>TIPO: Israel<br>VEL: 44 KM/H</div></div>`)[0];
+                popup_9ca85dcd976b8db25f8f5043c767f2e3.setContent(html_1b20bbef5ee5550aa30a8e4f4d48260c);
+            
+        
+
+        marker_105c9e26178a7c87e76fc17eac171508.bindPopup(popup_9ca85dcd976b8db25f8f5043c767f2e3)
+        ;
+
+        
+    
+    
+                marker_105c9e26178a7c87e76fc17eac171508.setIcon(div_icon_268d59aa7cdce22ae31becdc52a6c4ba);
+            
+    
+            var marker_3c4fc12494f82ccaff3a83910f4d8669 = L.marker(
+                [32.5338, 33.3574],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_c27c26189877dd23d20138ef732bde91 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(300.96deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_9140759d9ef759eb0257e06894900dbc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e0a6bf43be10a0af10cb43338c988b37 = $(`<div id="html_e0a6bf43be10a0af10cb43338c988b37" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ELY383</b><br>TIPO: Israel<br>VEL: 767 KM/H</div></div>`)[0];
+                popup_9140759d9ef759eb0257e06894900dbc.setContent(html_e0a6bf43be10a0af10cb43338c988b37);
+            
+        
+
+        marker_3c4fc12494f82ccaff3a83910f4d8669.bindPopup(popup_9140759d9ef759eb0257e06894900dbc)
+        ;
+
+        
+    
+    
+                marker_3c4fc12494f82ccaff3a83910f4d8669.setIcon(div_icon_c27c26189877dd23d20138ef732bde91);
+            
+    
+            ant_path_9e54b1b53d5145ef5c1b87c5203f18d3 = L.polyline.antPath(
+              [[32.5338, 33.3574], [33.408225814300735, 31.58655157257131]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_c1d8a2367ab667cfdeb9f8e6779396d7 = L.marker(
+                [36.6563, 33.2445],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_7d8bd37dc7c04684930fecf4ebf33592 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(317.79deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_ea93778e76b6041ee386e5e2e805bcc4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0b94fda88a02fe076719c01d43996f6e = $(`<div id="html_0b94fda88a02fe076719c01d43996f6e" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ELY5101</b><br>TIPO: Israel<br>VEL: 780 KM/H</div></div>`)[0];
+                popup_ea93778e76b6041ee386e5e2e805bcc4.setContent(html_0b94fda88a02fe076719c01d43996f6e);
+            
+        
+
+        marker_c1d8a2367ab667cfdeb9f8e6779396d7.bindPopup(popup_ea93778e76b6041ee386e5e2e805bcc4)
+        ;
+
+        
+    
+    
+                marker_c1d8a2367ab667cfdeb9f8e6779396d7.setIcon(div_icon_7d8bd37dc7c04684930fecf4ebf33592);
+            
+    
+            ant_path_1fd30d2e4c566fdc954e344c585df89e = L.polyline.antPath(
+              [[36.6563, 33.2445], [37.94615967039516, 31.75026327341604]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_fff32e23594a56e1bf39b4a50cecef00 = L.marker(
+                [32.0149, 34.8881],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_17950f732b980b095a73df65c5eea42a = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(75.94deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_8761b0acc94bfdc0eca11f062c980a52 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2fd72135dec6f20c64aff7753e57585b = $(`<div id="html_2fd72135dec6f20c64aff7753e57585b" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ELY391</b><br>TIPO: Israel<br>VEL: 35 KM/H</div></div>`)[0];
+                popup_8761b0acc94bfdc0eca11f062c980a52.setContent(html_2fd72135dec6f20c64aff7753e57585b);
+            
+        
+
+        marker_fff32e23594a56e1bf39b4a50cecef00.bindPopup(popup_8761b0acc94bfdc0eca11f062c980a52)
+        ;
+
+        
+    
+    
+                marker_fff32e23594a56e1bf39b4a50cecef00.setIcon(div_icon_17950f732b980b095a73df65c5eea42a);
+            
+    
+            var marker_bd81679100eb770662f4750005b2aa9b = L.marker(
+                [32.0032, 34.8782],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_bd4c24de85a871beb9d55ee22fb59730 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(30.94deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_8b0728ce19580ca7a8b9c1597c914dd8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6dfa4949b1518a2edca14092a38f6ff7 = $(`<div id="html_6dfa4949b1518a2edca14092a38f6ff7" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ELY325</b><br>TIPO: Israel<br>VEL: 27 KM/H</div></div>`)[0];
+                popup_8b0728ce19580ca7a8b9c1597c914dd8.setContent(html_6dfa4949b1518a2edca14092a38f6ff7);
+            
+        
+
+        marker_bd81679100eb770662f4750005b2aa9b.bindPopup(popup_8b0728ce19580ca7a8b9c1597c914dd8)
+        ;
+
+        
+    
+    
+                marker_bd81679100eb770662f4750005b2aa9b.setIcon(div_icon_bd4c24de85a871beb9d55ee22fb59730);
+            
+    
+            var marker_77de37fc9191b9d051b06c40114b8e70 = L.marker(
+                [32.3689, 33.6185],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_12688155333053df9f49ee808cafe5d0 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(301.52deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_5d298418531c316ae7f1a478ac58904d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_960737151a79741fa81d244036d76596 = $(`<div id="html_960737151a79741fa81d244036d76596" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ELY397</b><br>TIPO: Israel<br>VEL: 758 KM/H</div></div>`)[0];
+                popup_5d298418531c316ae7f1a478ac58904d.setContent(html_960737151a79741fa81d244036d76596);
+            
+        
+
+        marker_77de37fc9191b9d051b06c40114b8e70.bindPopup(popup_5d298418531c316ae7f1a478ac58904d)
+        ;
+
+        
+    
+    
+                marker_77de37fc9191b9d051b06c40114b8e70.setIcon(div_icon_12688155333053df9f49ee808cafe5d0);
+            
+    
+            ant_path_fe1b9ebd33e6696b50143ac20c65fbf1 = L.polyline.antPath(
+              [[32.3689, 33.6185], [33.24819441027982, 31.8809072491354]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_4bf0991fc138111f579bbbd5ab2db193 = L.marker(
+                [23.4318, 54.6117],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_5c6bf41d949c6d30ab2e04441cc12ffb = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(82.83deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_2ab48fa34c66f9335e658b28cf8af82f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eeb7bf9cbae052845c81a243f14fb925 = $(`<div id="html_eeb7bf9cbae052845c81a243f14fb925" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>UAE93Q</b><br>TIPO: United Arab Emirates<br>VEL: 965 KM/H</div></div>`)[0];
+                popup_2ab48fa34c66f9335e658b28cf8af82f.setContent(html_eeb7bf9cbae052845c81a243f14fb925);
+            
+        
+
+        marker_4bf0991fc138111f579bbbd5ab2db193.bindPopup(popup_2ab48fa34c66f9335e658b28cf8af82f)
+        ;
+
+        
+    
+    
+                marker_4bf0991fc138111f579bbbd5ab2db193.setIcon(div_icon_5c6bf41d949c6d30ab2e04441cc12ffb);
+            
+    
+            ant_path_621a935a7d5d1b7e3428314f10b44df1 = L.polyline.antPath(
+              [[23.4318, 54.6117], [23.68497891390942, 56.96248397826809]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_cf84582d1e20eb2aee2bbd7cd623648e = L.marker(
+                [32.9171, 38.0191],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_3ea2b3fbfede5c1335e031f7d443d1f9 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(153.79deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_0ea83b2f44d338d5175beb83ed2c8eec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_05c9a648365ca64501473af7b671e3de = $(`<div id="html_05c9a648365ca64501473af7b671e3de" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>UAE6FJ</b><br>TIPO: United Arab Emirates<br>VEL: 935 KM/H</div></div>`)[0];
+                popup_0ea83b2f44d338d5175beb83ed2c8eec.setContent(html_05c9a648365ca64501473af7b671e3de);
+            
+        
+
+        marker_cf84582d1e20eb2aee2bbd7cd623648e.bindPopup(popup_0ea83b2f44d338d5175beb83ed2c8eec)
+        ;
+
+        
+    
+    
+                marker_cf84582d1e20eb2aee2bbd7cd623648e.setIcon(div_icon_3ea2b3fbfede5c1335e031f7d443d1f9);
+            
+    
+            ant_path_d27b73c0b6554e3bd6a1687dfee530e7 = L.polyline.antPath(
+              [[32.9171, 38.0191], [31.026186132503963, 39.10249222806595]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_a8c7636e2d201907f95b14c43f621b71 = L.marker(
+                [24.5307, 56.4998],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_b7aec2f1544c7f173492f10b32f8f862 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(308.02deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_1d1df733e847a3f140622bb24630a80b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_53f4fdb6f0340b7c8a1baced5b1784a4 = $(`<div id="html_53f4fdb6f0340b7c8a1baced5b1784a4" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>UAE9851</b><br>TIPO: Bulgaria<br>VEL: 701 KM/H</div></div>`)[0];
+                popup_1d1df733e847a3f140622bb24630a80b.setContent(html_53f4fdb6f0340b7c8a1baced5b1784a4);
+            
+        
+
+        marker_a8c7636e2d201907f95b14c43f621b71.bindPopup(popup_1d1df733e847a3f140622bb24630a80b)
+        ;
+
+        
+    
+    
+                marker_a8c7636e2d201907f95b14c43f621b71.setIcon(div_icon_b7aec2f1544c7f173492f10b32f8f862);
+            
+    
+            ant_path_5e3d9ceeb9d6c43912dc234876c207bd = L.polyline.antPath(
+              [[24.5307, 56.4998], [25.4945879704372, 55.125146680886104]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_58bab9796e29e00c12f78d9043470694 = L.marker(
+                [31.3017, 35.928],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_90c6191bfaded1a4815a45d5551b2a57 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(158.54deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_ce499be607b4edcfeea4eb466c526372 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_806d9b8d340a4f81fb8c151fbe1ee7d8 = $(`<div id="html_806d9b8d340a4f81fb8c151fbe1ee7d8" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ELY087</b><br>TIPO: Israel<br>VEL: 856 KM/H</div></div>`)[0];
+                popup_ce499be607b4edcfeea4eb466c526372.setContent(html_806d9b8d340a4f81fb8c151fbe1ee7d8);
+            
+        
+
+        marker_58bab9796e29e00c12f78d9043470694.bindPopup(popup_ce499be607b4edcfeea4eb466c526372)
+        ;
+
+        
+    
+    
+                marker_58bab9796e29e00c12f78d9043470694.setIcon(div_icon_90c6191bfaded1a4815a45d5551b2a57);
+            
+    
+            ant_path_c0615e632ed36df03975483a0397e9ba = L.polyline.antPath(
+              [[31.3017, 35.928], [29.508775076933134, 36.736590790688716]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_ca9a664d91d71458e1cbbd93ca1150d4 = L.marker(
+                [23.5899, 50.5128],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_66672bb7f609290803f7128f4157ec5a = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(112.34deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_1589540c9c78bbad1e65380b119aed44 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_455e8e2de94012970fb73f2ac9711c1e = $(`<div id="html_455e8e2de94012970fb73f2ac9711c1e" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ABY336</b><br>TIPO: United Arab Emirates<br>VEL: 979 KM/H</div></div>`)[0];
+                popup_1589540c9c78bbad1e65380b119aed44.setContent(html_455e8e2de94012970fb73f2ac9711c1e);
+            
+        
+
+        marker_ca9a664d91d71458e1cbbd93ca1150d4.bindPopup(popup_1589540c9c78bbad1e65380b119aed44)
+        ;
+
+        
+    
+    
+                marker_ca9a664d91d71458e1cbbd93ca1150d4.setIcon(div_icon_66672bb7f609290803f7128f4157ec5a);
+            
+    
+            ant_path_b244cf0be849178983dc603931c98a65 = L.polyline.antPath(
+              [[23.5899, 50.5128], [22.7375976998359, 52.720610631039804]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_f6840d1f42abd1f4f4c89300ab177f8f = L.marker(
+                [23.2625, 53.1743],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_2eea15f8f75ec051af5ce50580d221e2 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(82.63deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_45179a9ba4d7f3e10f4f6c9881e78dec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7506943d50145e15f1067d4b32d24491 = $(`<div id="html_7506943d50145e15f1067d4b32d24491" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>UAE818</b><br>TIPO: United Arab Emirates<br>VEL: 1025 KM/H</div></div>`)[0];
+                popup_45179a9ba4d7f3e10f4f6c9881e78dec.setContent(html_7506943d50145e15f1067d4b32d24491);
+            
+        
+
+        marker_f6840d1f42abd1f4f4c89300ab177f8f.bindPopup(popup_45179a9ba4d7f3e10f4f6c9881e78dec)
+        ;
+
+        
+    
+    
+                marker_f6840d1f42abd1f4f4c89300ab177f8f.setIcon(div_icon_2eea15f8f75ec051af5ce50580d221e2);
+            
+    
+            ant_path_9740fa22f42536d43a2ff28b0eee4b24 = L.polyline.antPath(
+              [[23.2625, 53.1743], [23.538452436824553, 55.667821933453034]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_405fdc0bd40d69d28ad5c8536bcf821a = L.marker(
+                [32.0167, 34.8741],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_7b9482ccc71be5e87f9d4522f982721a = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(81.56deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_441a20cb9a264cbf57659f729969b3a4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_193ea6aad3ba4932699f0834b9cff52c = $(`<div id="html_193ea6aad3ba4932699f0834b9cff52c" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>BRD3</b><br>TIPO: Israel<br>VEL: 33 KM/H</div></div>`)[0];
+                popup_441a20cb9a264cbf57659f729969b3a4.setContent(html_193ea6aad3ba4932699f0834b9cff52c);
+            
+        
+
+        marker_405fdc0bd40d69d28ad5c8536bcf821a.bindPopup(popup_441a20cb9a264cbf57659f729969b3a4)
+        ;
+
+        
+    
+    
+                marker_405fdc0bd40d69d28ad5c8536bcf821a.setIcon(div_icon_7b9482ccc71be5e87f9d4522f982721a);
+            
+    
+            var marker_a7698deaf8dfd668d5961aff5232c592 = L.marker(
+                [24.7857, 56.5362],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_7859c08082f34509e94c90d3149a4d9b = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(293.87deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_e2b50b5eef451bb1d12ccab37f713865 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3abe1df6e1bb8f1ac1ac1115c2025328 = $(`<div id="html_3abe1df6e1bb8f1ac1ac1115c2025328" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>FDB540</b><br>TIPO: United Arab Emirates<br>VEL: 705 KM/H</div></div>`)[0];
+                popup_e2b50b5eef451bb1d12ccab37f713865.setContent(html_3abe1df6e1bb8f1ac1ac1115c2025328);
+            
+        
+
+        marker_a7698deaf8dfd668d5961aff5232c592.bindPopup(popup_e2b50b5eef451bb1d12ccab37f713865)
+        ;
+
+        
+    
+    
+                marker_a7698deaf8dfd668d5961aff5232c592.setIcon(div_icon_7859c08082f34509e94c90d3149a4d9b);
+            
+    
+            ant_path_51e25fe90841a7a20e0e9344e9d2a205 = L.polyline.antPath(
+              [[24.7857, 56.5362], [25.41833214505361, 54.93188500598506]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_46cc291612546f26b0309de4b8493358 = L.marker(
+                [30.6575, 33.5871],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_17f820f68233457a240c8d1980d496d0 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(331.72deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_c62538d427140e7439d50e50bab5371a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_198714266df6bb32c4794c47ebd560b8 = $(`<div id="html_198714266df6bb32c4794c47ebd560b8" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ETD6XY</b><br>TIPO: United Arab Emirates<br>VEL: 829 KM/H</div></div>`)[0];
+                popup_c62538d427140e7439d50e50bab5371a.setContent(html_198714266df6bb32c4794c47ebd560b8);
+            
+        
+
+        marker_46cc291612546f26b0309de4b8493358.bindPopup(popup_c62538d427140e7439d50e50bab5371a)
+        ;
+
+        
+    
+    
+                marker_46cc291612546f26b0309de4b8493358.setIcon(div_icon_17f820f68233457a240c8d1980d496d0);
+            
+    
+            ant_path_d1beb3e87ac5b6384d6549ddfb22372f = L.polyline.antPath(
+              [[30.6575, 33.5871], [32.293946152842466, 32.54307479048262]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_42ac3679bb978c4fb60c7747aeec6a6f = L.marker(
+                [23.4241, 53.0847],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_fdf5bcef3d23b49058d58b0676944660 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(261.55deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_c0ed1cb6bf0d2fd9b07fe4a81e6ccbda = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_50d1b1b2fc48c44d8b5a25bb59d67545 = $(`<div id="html_50d1b1b2fc48c44d8b5a25bb59d67545" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>FDB855</b><br>TIPO: United Arab Emirates<br>VEL: 794 KM/H</div></div>`)[0];
+                popup_c0ed1cb6bf0d2fd9b07fe4a81e6ccbda.setContent(html_50d1b1b2fc48c44d8b5a25bb59d67545);
+            
+        
+
+        marker_42ac3679bb978c4fb60c7747aeec6a6f.bindPopup(popup_c0ed1cb6bf0d2fd9b07fe4a81e6ccbda)
+        ;
+
+        
+    
+    
+                marker_42ac3679bb978c4fb60c7747aeec6a6f.setIcon(div_icon_fdf5bcef3d23b49058d58b0676944660);
+            
+    
+            ant_path_0c6cff35992a6d13b608a697ddf4b7d0 = L.polyline.antPath(
+              [[23.4241, 53.0847], [23.150102432868028, 51.1645510071068]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_3bad6eb9bfc8fc0ebee36c3d4f1b78ab = L.marker(
+                [31.9619, 34.7455],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_b58469ca66d70cf4cc72660d3cdc09ed = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(171.57deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_2edb7e3aaf78559d51eb29f7493b5fef = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9b3524c42c7c688ecf6a1c83036d0765 = $(`<div id="html_9b3524c42c7c688ecf6a1c83036d0765" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>4XHSF</b><br>TIPO: Israel<br>VEL: 152 KM/H</div></div>`)[0];
+                popup_2edb7e3aaf78559d51eb29f7493b5fef.setContent(html_9b3524c42c7c688ecf6a1c83036d0765);
+            
+        
+
+        marker_3bad6eb9bfc8fc0ebee36c3d4f1b78ab.bindPopup(popup_2edb7e3aaf78559d51eb29f7493b5fef)
+        ;
+
+        
+    
+    
+                marker_3bad6eb9bfc8fc0ebee36c3d4f1b78ab.setIcon(div_icon_b58469ca66d70cf4cc72660d3cdc09ed);
+            
+    
+            ant_path_f2a24284353d3709b30c6a977b163cb9 = L.polyline.antPath(
+              [[31.9619, 34.7455], [31.62465500046729, 34.80419416941793]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_e45d5fbdfdd84ecd88fa640e8fc148fe = L.marker(
+                [26.2258, 51.0988],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_099fa764e0eff0c9a06a703712323469 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(119.26deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_42cf5955315fe3e26fb1f9806ce265f3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2ab2752e75683a4ca3d5ca87639c654c = $(`<div id="html_2ab2752e75683a4ca3d5ca87639c654c" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ABY104</b><br>TIPO: United Arab Emirates<br>VEL: 705 KM/H</div></div>`)[0];
+                popup_42cf5955315fe3e26fb1f9806ce265f3.setContent(html_2ab2752e75683a4ca3d5ca87639c654c);
+            
+        
+
+        marker_e45d5fbdfdd84ecd88fa640e8fc148fe.bindPopup(popup_42cf5955315fe3e26fb1f9806ce265f3)
+        ;
+
+        
+    
+    
+                marker_e45d5fbdfdd84ecd88fa640e8fc148fe.setIcon(div_icon_099fa764e0eff0c9a06a703712323469);
+            
+    
+            ant_path_f38d1291a2748bd672407af239debe17 = L.polyline.antPath(
+              [[26.2258, 51.0988], [25.443232107788244, 52.62963277526398]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_80fc09c93260da5c8cbca7ca6873136c = L.marker(
+                [24.1206, 55.6011],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_24a7178247f2f177bb39e0abac4ab42c = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(27.9deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_d0a3481dac9fe8c4122af7939433bebe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ecb4e1e559c80a896df9d6a2abbe7fa = $(`<div id="html_0ecb4e1e559c80a896df9d6a2abbe7fa" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>UAE238</b><br>TIPO: United Arab Emirates<br>VEL: 815 KM/H</div></div>`)[0];
+                popup_d0a3481dac9fe8c4122af7939433bebe.setContent(html_0ecb4e1e559c80a896df9d6a2abbe7fa);
+            
+        
+
+        marker_80fc09c93260da5c8cbca7ca6873136c.bindPopup(popup_d0a3481dac9fe8c4122af7939433bebe)
+        ;
+
+        
+    
+    
+                marker_80fc09c93260da5c8cbca7ca6873136c.setIcon(div_icon_24a7178247f2f177bb39e0abac4ab42c);
+            
+    
+            ant_path_ab7bcd2fed1f4715f73c863a83af414e = L.polyline.antPath(
+              [[24.1206, 55.6011], [25.737447828931437, 56.553087608543535]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_f89b82d1ea8168bca416c27634b3d98d = L.marker(
+                [32.6448, 33.9853],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_c569f5961aa4ee02d7dc455784ddfef6 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(122.29deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_6cfa8e908b536afa95ba21740fd986c6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3f5f3f9c1a3efe175e04b72083fbb375 = $(`<div id="html_3f5f3f9c1a3efe175e04b72083fbb375" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>AIZ2218</b><br>TIPO: Israel<br>VEL: 780 KM/H</div></div>`)[0];
+                popup_6cfa8e908b536afa95ba21740fd986c6.setContent(html_3f5f3f9c1a3efe175e04b72083fbb375);
+            
+        
+
+        marker_f89b82d1ea8168bca416c27634b3d98d.bindPopup(popup_6cfa8e908b536afa95ba21740fd986c6)
+        ;
+
+        
+    
+    
+                marker_f89b82d1ea8168bca416c27634b3d98d.setIcon(div_icon_c569f5961aa4ee02d7dc455784ddfef6);
+            
+    
+            ant_path_2fee05a4b2bf4e47f4f13a60a7739535 = L.polyline.antPath(
+              [[32.6448, 33.9853], [31.695995744435116, 35.72751853247363]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_93afc7e6893ecd1c9e82710606acba0a = L.marker(
+                [32.8375, 33.7563],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_4edfedd01a8252daa6e0c8d2b0b4da2f = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(126.41deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_0b71a43716966a5a6917dbcc38526214 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dea21c6a5275f02989c06bd74c4956ca = $(`<div id="html_dea21c6a5275f02989c06bd74c4956ca" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>AIZ514</b><br>TIPO: Israel<br>VEL: 877 KM/H</div></div>`)[0];
+                popup_0b71a43716966a5a6917dbcc38526214.setContent(html_dea21c6a5275f02989c06bd74c4956ca);
+            
+        
+
+        marker_93afc7e6893ecd1c9e82710606acba0a.bindPopup(popup_0b71a43716966a5a6917dbcc38526214)
+        ;
+
+        
+    
+    
+                marker_93afc7e6893ecd1c9e82710606acba0a.setIcon(div_icon_4edfedd01a8252daa6e0c8d2b0b4da2f);
+            
+    
+            ant_path_4cdc43984529f553ae46ff81cc5c2e97 = L.polyline.antPath(
+              [[32.8375, 33.7563], [31.653592468364682, 35.619970153939924]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_99fd8c5ad80c3a7121424ee58494f8f5 = L.marker(
+                [23.2419, 53.0086],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_8489cf4654ea67b315c4293e6e6d5596 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(82.44deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_ed21a03de2c2cfd80f9e3b38f6be9b06 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_69f15f3513b6e4635e03bc1e8d72913a = $(`<div id="html_69f15f3513b6e4635e03bc1e8d72913a" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ETD44</b><br>TIPO: United Arab Emirates<br>VEL: 1000 KM/H</div></div>`)[0];
+                popup_ed21a03de2c2cfd80f9e3b38f6be9b06.setContent(html_69f15f3513b6e4635e03bc1e8d72913a);
+            
+        
+
+        marker_99fd8c5ad80c3a7121424ee58494f8f5.bindPopup(popup_ed21a03de2c2cfd80f9e3b38f6be9b06)
+        ;
+
+        
+    
+    
+                marker_99fd8c5ad80c3a7121424ee58494f8f5.setIcon(div_icon_8489cf4654ea67b315c4293e6e6d5596);
+            
+    
+            ant_path_b51e7cb28e701684efad294a7047b9e8 = L.polyline.antPath(
+              [[23.2419, 53.0086], [23.518839245765708, 55.438179778291875]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_d6fc8de7c56c82f1571e708b5abaf226 = L.marker(
+                [25.1449, 55.5588],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_24150decdb27337913f97b6c61d80edf = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(301.48deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_74a32e4edd6a6b1fd137a568bb79ab11 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8a95a9a38a533dfeb5a1b660573ea758 = $(`<div id="html_8a95a9a38a533dfeb5a1b660573ea758" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>FDB1QV</b><br>TIPO: United Arab Emirates<br>VEL: 319 KM/H</div></div>`)[0];
+                popup_74a32e4edd6a6b1fd137a568bb79ab11.setContent(html_8a95a9a38a533dfeb5a1b660573ea758);
+            
+        
+
+        marker_d6fc8de7c56c82f1571e708b5abaf226.bindPopup(popup_74a32e4edd6a6b1fd137a568bb79ab11)
+        ;
+
+        
+    
+    
+                marker_d6fc8de7c56c82f1571e708b5abaf226.setIcon(div_icon_24150decdb27337913f97b6c61d80edf);
+            
+    
+            ant_path_c40f863f5a7cc486086fb1ac30538e7c = L.polyline.antPath(
+              [[25.1449, 55.5588], [25.518129706870972, 54.88058248046202]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_b53bd364b1f29efbbfc103ba497a5ead = L.marker(
+                [28.77, 33.3344],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_0052935c0ee8ac2077c87a3821a6f40e = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(308.6deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_c18c44bf3d70f34f1e9c268eaa4913d0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_af7e4f10608e4744b378500afb68003f = $(`<div id="html_af7e4f10608e4744b378500afb68003f" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>UAE2K</b><br>TIPO: United Arab Emirates<br>VEL: 787 KM/H</div></div>`)[0];
+                popup_c18c44bf3d70f34f1e9c268eaa4913d0.setContent(html_af7e4f10608e4744b378500afb68003f);
+            
+        
+
+        marker_b53bd364b1f29efbbfc103ba497a5ead.bindPopup(popup_c18c44bf3d70f34f1e9c268eaa4913d0)
+        ;
+
+        
+    
+    
+                marker_b53bd364b1f29efbbfc103ba497a5ead.setIcon(div_icon_0052935c0ee8ac2077c87a3821a6f40e);
+            
+    
+            ant_path_d57f111edff5bd62bf250e4250351283 = L.polyline.antPath(
+              [[28.77, 33.3344], [29.864130384927172, 31.74045843332643]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_f329819bb75d96500834db5d70ce4d0e = L.marker(
+                [23.2098, 51.4823],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_d48cb56d78d1718302f85ef2b20a7ac6 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(94.2deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_742aec208e5846ebec14d88bf53d441d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6f29afad6100fcd2c6ce535e16899f97 = $(`<div id="html_6f29afad6100fcd2c6ce535e16899f97" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ABY148</b><br>TIPO: United Arab Emirates<br>VEL: 936 KM/H</div></div>`)[0];
+                popup_742aec208e5846ebec14d88bf53d441d.setContent(html_6f29afad6100fcd2c6ce535e16899f97);
+            
+        
+
+        marker_f329819bb75d96500834db5d70ce4d0e.bindPopup(popup_742aec208e5846ebec14d88bf53d441d)
+        ;
+
+        
+    
+    
+                marker_f329819bb75d96500834db5d70ce4d0e.setIcon(div_icon_d48cb56d78d1718302f85ef2b20a7ac6);
+            
+    
+            ant_path_722226f9ae4121a2482ac49d867ac104 = L.polyline.antPath(
+              [[23.2098, 51.4823], [23.03926440556341, 53.76288896862933]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_c80b61a84e7904a8c97978129de674ed = L.marker(
+                [29.4417, 35.0891],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_dc2853a7dba9854b41bbb744f512ea41 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(75.21deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_ef95dce4754a46930b31a8f79432e922 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_387838b8bb3e5dd34fda16c8f725c2b9 = $(`<div id="html_387838b8bb3e5dd34fda16c8f725c2b9" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>UAE21U</b><br>TIPO: United Arab Emirates<br>VEL: 1023 KM/H</div></div>`)[0];
+                popup_ef95dce4754a46930b31a8f79432e922.setContent(html_387838b8bb3e5dd34fda16c8f725c2b9);
+            
+        
+
+        marker_c80b61a84e7904a8c97978129de674ed.bindPopup(popup_ef95dce4754a46930b31a8f79432e922)
+        ;
+
+        
+    
+    
+                marker_c80b61a84e7904a8c97978129de674ed.setIcon(div_icon_dc2853a7dba9854b41bbb744f512ea41);
+            
+    
+            ant_path_2d3c09baf78c24dd3f57345f32710cd6 = L.polyline.antPath(
+              [[29.4417, 35.0891], [30.004128230874343, 37.656881139640646]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_3f8b20b3e616d7a7607d8dbf70f54307 = L.marker(
+                [25.0197, 56.5391],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_26298cfd34a8ef3829094294831c2d8d = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(297.36deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_33f7e26bf1bff9d5b7a0333fe76a4047 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6d77716ee76e22215708c3a5ee70778c = $(`<div id="html_6d77716ee76e22215708c3a5ee70778c" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ABY515</b><br>TIPO: United Arab Emirates<br>VEL: 596 KM/H</div></div>`)[0];
+                popup_33f7e26bf1bff9d5b7a0333fe76a4047.setContent(html_6d77716ee76e22215708c3a5ee70778c);
+            
+        
+
+        marker_3f8b20b3e616d7a7607d8dbf70f54307.bindPopup(popup_33f7e26bf1bff9d5b7a0333fe76a4047)
+        ;
+
+        
+    
+    
+                marker_3f8b20b3e616d7a7607d8dbf70f54307.setIcon(div_icon_26298cfd34a8ef3829094294831c2d8d);
+            
+    
+            ant_path_e6d1e3d87d1b41a1d04213c53b188775 = L.polyline.antPath(
+              [[25.0197, 56.5391], [25.630071058020352, 55.21829988423577]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_5f56455f96306b7f7b4f94358b3c4aeb = L.marker(
+                [24.1007, 55.6216],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_ae037d2c3bc9a38bc028533caaf2b506 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(40.69deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_a0f2c8a0c7c76e4c905a466b4447ac3f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b2a1dc6751dd50bc9398c78d00f2046 = $(`<div id="html_3b2a1dc6751dd50bc9398c78d00f2046" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>UAE41P</b><br>TIPO: United Arab Emirates<br>VEL: 767 KM/H</div></div>`)[0];
+                popup_a0f2c8a0c7c76e4c905a466b4447ac3f.setContent(html_3b2a1dc6751dd50bc9398c78d00f2046);
+            
+        
+
+        marker_5f56455f96306b7f7b4f94358b3c4aeb.bindPopup(popup_a0f2c8a0c7c76e4c905a466b4447ac3f)
+        ;
+
+        
+    
+    
+                marker_5f56455f96306b7f7b4f94358b3c4aeb.setIcon(div_icon_ae037d2c3bc9a38bc028533caaf2b506);
+            
+    
+            ant_path_451e4b489475f8c42b959586670ba7a7 = L.polyline.antPath(
+              [[24.1007, 55.6216], [25.403094991264055, 56.86604135794702]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_4b03c35c40b83421d01269bdcb235729 = L.marker(
+                [23.2588, 53.1471],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_434049504950400a9e6e48066f9deb3a = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(82.53deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_77d87b6a50fdb0d86ba3834072dddd40 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b5f5496004a4e609ee6a40b6ef8bd117 = $(`<div id="html_b5f5496004a4e609ee6a40b6ef8bd117" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>FDB3HP</b><br>TIPO: United Arab Emirates<br>VEL: 926 KM/H</div></div>`)[0];
+                popup_77d87b6a50fdb0d86ba3834072dddd40.setContent(html_b5f5496004a4e609ee6a40b6ef8bd117);
+            
+        
+
+        marker_4b03c35c40b83421d01269bdcb235729.bindPopup(popup_77d87b6a50fdb0d86ba3834072dddd40)
+        ;
+
+        
+    
+    
+                marker_4b03c35c40b83421d01269bdcb235729.setIcon(div_icon_434049504950400a9e6e48066f9deb3a);
+            
+    
+            ant_path_ef2b964f24d38a2a44f299ee2f4a6fbe = L.polyline.antPath(
+              [[23.2588, 53.1471], [23.51351235527691, 55.39948751543686]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_a3f203999e199dec2cc3edfbbdf8ea00 = L.marker(
+                [24.642, 55.8459],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_dda3b2a57a9433556072b648fd8dddf6 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(14.23deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_ce20b8093a384b68d61df2ac4b6a7264 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec2b8aca594908911ea6d8ded0c7dfce = $(`<div id="html_ec2b8aca594908911ea6d8ded0c7dfce" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>FDB3DK</b><br>TIPO: United Arab Emirates<br>VEL: 655 KM/H</div></div>`)[0];
+                popup_ce20b8093a384b68d61df2ac4b6a7264.setContent(html_ec2b8aca594908911ea6d8ded0c7dfce);
+            
+        
+
+        marker_a3f203999e199dec2cc3edfbbdf8ea00.bindPopup(popup_ce20b8093a384b68d61df2ac4b6a7264)
+        ;
+
+        
+    
+    
+                marker_a3f203999e199dec2cc3edfbbdf8ea00.setIcon(div_icon_dda3b2a57a9433556072b648fd8dddf6);
+            
+    
+            ant_path_32b9fc3756412b6c5e6d1e0b2bf136ea = L.polyline.antPath(
+              [[24.642, 55.8459], [26.06966256490065, 56.24906806654418]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_eaef43aca11b986ff5f5ca02ba656332 = L.marker(
+                [23.1959, 51.8313],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_9b2dd234d05d5a5aed6694e0a22be258 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(95.37deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_992a532a1288e1cf1048b041e1cbb7c1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8eaaf14bdc2837325b20f7331351fdb5 = $(`<div id="html_8eaaf14bdc2837325b20f7331351fdb5" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>FDB1082</b><br>TIPO: United Arab Emirates<br>VEL: 969 KM/H</div></div>`)[0];
+                popup_992a532a1288e1cf1048b041e1cbb7c1.setContent(html_8eaaf14bdc2837325b20f7331351fdb5);
+            
+        
+
+        marker_eaef43aca11b986ff5f5ca02ba656332.bindPopup(popup_992a532a1288e1cf1048b041e1cbb7c1)
+        ;
+
+        
+    
+    
+                marker_eaef43aca11b986ff5f5ca02ba656332.setIcon(div_icon_9b2dd234d05d5a5aed6694e0a22be258);
+            
+    
+            ant_path_97874fa11727b43130564096fc19b454 = L.polyline.antPath(
+              [[23.1959, 51.8313], [22.974457345015534, 54.18769442858413]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_2b2d7b54e39574442c74a21943faa90e = L.marker(
+                [25.1699, 55.7437],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_b80a4c4667d39b0e9a8c7cfeacb4b86c = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(325.19deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_8a4fbed9ac0c586d7b68e57eda8e418a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_938fd4faf4f9f8bb2ffb6e47f7340a6a = $(`<div id="html_938fd4faf4f9f8bb2ffb6e47f7340a6a" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ABY155</b><br>TIPO: United Arab Emirates<br>VEL: 422 KM/H</div></div>`)[0];
+                popup_8a4fbed9ac0c586d7b68e57eda8e418a.setContent(html_938fd4faf4f9f8bb2ffb6e47f7340a6a);
+            
+        
+
+        marker_2b2d7b54e39574442c74a21943faa90e.bindPopup(popup_8a4fbed9ac0c586d7b68e57eda8e418a)
+        ;
+
+        
+    
+    
+                marker_2b2d7b54e39574442c74a21943faa90e.setIcon(div_icon_b80a4c4667d39b0e9a8c7cfeacb4b86c);
+            
+    
+            ant_path_9444713a12ec88680f0587af880b2b25 = L.polyline.antPath(
+              [[25.1699, 55.7437], [25.94726429885774, 55.14169876871157]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_61db70fe99891c222101ed74f6a58d39 = L.marker(
+                [25.2304, 55.405],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_9723ab15b6743d7bfe42a34cc8d48b8e = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(301.24deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_fe99672f8fd17fee2f0788ed7aa7c39c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2d1a032737ad7e028b72acd3d7daf16c = $(`<div id="html_2d1a032737ad7e028b72acd3d7daf16c" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>UAE5WR</b><br>TIPO: United Arab Emirates<br>VEL: 264 KM/H</div></div>`)[0];
+                popup_fe99672f8fd17fee2f0788ed7aa7c39c.setContent(html_2d1a032737ad7e028b72acd3d7daf16c);
+            
+        
+
+        marker_61db70fe99891c222101ed74f6a58d39.bindPopup(popup_fe99672f8fd17fee2f0788ed7aa7c39c)
+        ;
+
+        
+    
+    
+                marker_61db70fe99891c222101ed74f6a58d39.setIcon(div_icon_9723ab15b6743d7bfe42a34cc8d48b8e);
+            
+    
+            ant_path_6829ba9fb5ffef53285ae860b57bb386 = L.polyline.antPath(
+              [[25.2304, 55.405], [25.53748428453087, 54.84197628652275]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_4e8e1e09bc7ff62d5ce6c897d297d4aa = L.marker(
+                [31.7171, 35.9993],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_4e432c12990974949b2d92f1d9a3bae5 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(0deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_735d625b5836464fb986082bfb8d1a2c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1eaa81bfaef5785c7dfb0d0fc6d87594 = $(`<div id="html_1eaa81bfaef5785c7dfb0d0fc6d87594" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>EXS36UM</b><br>TIPO: United Kingdom<br>VEL: 0 KM/H</div></div>`)[0];
+                popup_735d625b5836464fb986082bfb8d1a2c.setContent(html_1eaa81bfaef5785c7dfb0d0fc6d87594);
+            
+        
+
+        marker_4e8e1e09bc7ff62d5ce6c897d297d4aa.bindPopup(popup_735d625b5836464fb986082bfb8d1a2c)
+        ;
+
+        
+    
+    
+                marker_4e8e1e09bc7ff62d5ce6c897d297d4aa.setIcon(div_icon_4e432c12990974949b2d92f1d9a3bae5);
+            
+    
+            var marker_f7befdedefbf43549371ae3834e2e4f4 = L.marker(
+                [23.5086, 53.7127],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_d78377317185a09fb5af0171a20b1924 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(261.77deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_e6fad7784cd42e4736f1b4ebdd8fb58d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f57802c4c78734f26c90e31df6b50197 = $(`<div id="html_f57802c4c78734f26c90e31df6b50197" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ABY283</b><br>TIPO: United Arab Emirates<br>VEL: 763 KM/H</div></div>`)[0];
+                popup_e6fad7784cd42e4736f1b4ebdd8fb58d.setContent(html_f57802c4c78734f26c90e31df6b50197);
+            
+        
+
+        marker_f7befdedefbf43549371ae3834e2e4f4.bindPopup(popup_e6fad7784cd42e4736f1b4ebdd8fb58d)
+        ;
+
+        
+    
+    
+                marker_f7befdedefbf43549371ae3834e2e4f4.setIcon(div_icon_d78377317185a09fb5af0171a20b1924);
+            
+    
+            ant_path_e9a269c99acba952e8d1bb405db37d79 = L.polyline.antPath(
+              [[23.5086, 53.7127], [23.251981852348887, 51.86359536604226]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_fe1c271385bba2b6a303aa86607face1 = L.marker(
+                [23.9484, 49.5562],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_dc8e408f810b756b504f7747ee2ef41c = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(111.93deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_cbe5e6ce13c2e82e32a8ff5f9dd13513 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_74eda564509d837fe60051c06330cd04 = $(`<div id="html_74eda564509d837fe60051c06330cd04" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ABY322</b><br>TIPO: United Arab Emirates<br>VEL: 932 KM/H</div></div>`)[0];
+                popup_cbe5e6ce13c2e82e32a8ff5f9dd13513.setContent(html_74eda564509d837fe60051c06330cd04);
+            
+        
+
+        marker_fe1c271385bba2b6a303aa86607face1.bindPopup(popup_cbe5e6ce13c2e82e32a8ff5f9dd13513)
+        ;
+
+        
+    
+    
+                marker_fe1c271385bba2b6a303aa86607face1.setIcon(div_icon_dc8e408f810b756b504f7747ee2ef41c);
+            
+    
+            ant_path_e38355b0a8aee5d4eab0197ad4b734b0 = L.polyline.antPath(
+              [[23.9484, 49.5562], [23.151124991248594, 51.6709902055203]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_6533cc47937d216a69cdf65186ebbe1e = L.marker(
+                [23.2557, 51.3907],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_a4340da9126023a07e928bddd1aa2e61 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(109.48deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_88913f2afbe327a8700478d6c6027724 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c25cdeefb81eecd45a3a539eff91db3c = $(`<div id="html_c25cdeefb81eecd45a3a539eff91db3c" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ABY685</b><br>TIPO: United Arab Emirates<br>VEL: 933 KM/H</div></div>`)[0];
+                popup_88913f2afbe327a8700478d6c6027724.setContent(html_c25cdeefb81eecd45a3a539eff91db3c);
+            
+        
+
+        marker_6533cc47937d216a69cdf65186ebbe1e.bindPopup(popup_88913f2afbe327a8700478d6c6027724)
+        ;
+
+        
+    
+    
+                marker_6533cc47937d216a69cdf65186ebbe1e.setIcon(div_icon_a4340da9126023a07e928bddd1aa2e61);
+            
+    
+            ant_path_def911353434e8acb01bb607b243f7a0 = L.polyline.antPath(
+              [[23.2557, 51.3907], [22.541658146190883, 53.5320893342284]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_2eae0c15ec667fb620882fe29cf46a22 = L.marker(
+                [25.1631, 52.5498],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_bba22d8d51eb90443ec584e330d0f66a = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(130.65deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_2212e7bdea6b3a84599bd822b6a1ba6b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e16f3a552afbb6de63e2473e340026b6 = $(`<div id="html_e16f3a552afbb6de63e2473e340026b6" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ADY016</b><br>TIPO: United Arab Emirates<br>VEL: 759 KM/H</div></div>`)[0];
+                popup_2212e7bdea6b3a84599bd822b6a1ba6b.setContent(html_e16f3a552afbb6de63e2473e340026b6);
+            
+        
+
+        marker_2eae0c15ec667fb620882fe29cf46a22.bindPopup(popup_2212e7bdea6b3a84599bd822b6a1ba6b)
+        ;
+
+        
+    
+    
+                marker_2eae0c15ec667fb620882fe29cf46a22.setIcon(div_icon_bba22d8d51eb90443ec584e330d0f66a);
+            
+    
+            ant_path_907bfaedab10ec769d905594d0f95d82 = L.polyline.antPath(
+              [[25.1631, 52.5498], [24.044535681698985, 53.96769669354276]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_4ae56bd301159484bb03405c6c8bef43 = L.marker(
+                [24.9603, 56.0844],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_1b9a5080be01692049fd3c4af64a6f72 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(311.73deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_6742acc907a342fec07fca073b431f6d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a2aa8479e5bdfae00db0d5655414fefd = $(`<div id="html_a2aa8479e5bdfae00db0d5655414fefd" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>FDB308</b><br>TIPO: United Arab Emirates<br>VEL: 665 KM/H</div></div>`)[0];
+                popup_6742acc907a342fec07fca073b431f6d.setContent(html_a2aa8479e5bdfae00db0d5655414fefd);
+            
+        
+
+        marker_4ae56bd301159484bb03405c6c8bef43.bindPopup(popup_6742acc907a342fec07fca073b431f6d)
+        ;
+
+        
+    
+    
+                marker_4ae56bd301159484bb03405c6c8bef43.setIcon(div_icon_1b9a5080be01692049fd3c4af64a6f72);
+            
+    
+            ant_path_1d94b99b5682f68232a28636a2d94cbe = L.polyline.antPath(
+              [[24.9603, 56.0844], [25.950364488299467, 54.84348044625764]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_9b7eedda304a03808ead02e4df22db50 = L.marker(
+                [25.1473, 56.2911],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_130515e8c91142e7214aab8b1596c6a8 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(294.05deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_eb4de721eb11decbe9fcb5726663d5ab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f1637d79b38c6b98496b532a7997ef1b = $(`<div id="html_f1637d79b38c6b98496b532a7997ef1b" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ABY543</b><br>TIPO: United Arab Emirates<br>VEL: 509 KM/H</div></div>`)[0];
+                popup_eb4de721eb11decbe9fcb5726663d5ab.setContent(html_f1637d79b38c6b98496b532a7997ef1b);
+            
+        
+
+        marker_9b7eedda304a03808ead02e4df22db50.bindPopup(popup_eb4de721eb11decbe9fcb5726663d5ab)
+        ;
+
+        
+    
+    
+                marker_9b7eedda304a03808ead02e4df22db50.setIcon(div_icon_130515e8c91142e7214aab8b1596c6a8);
+            
+    
+            ant_path_12e70358912717dd28aeceb9a3594149 = L.polyline.antPath(
+              [[25.1473, 56.2911], [25.609195091291912, 55.13211873955628]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_b53dba73c33dd7df7c46bbd46ceacc05 = L.marker(
+                [23.3635, 50.4847],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_95d86d4a22f1a65d5b30815f55ff6f96 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(96.67deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_663aa5a6cc044a999c19a984900999bf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_920af5e3307d5c46459d2363056ea54d = $(`<div id="html_920af5e3307d5c46459d2363056ea54d" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>FDB898</b><br>TIPO: United Arab Emirates<br>VEL: 925 KM/H</div></div>`)[0];
+                popup_663aa5a6cc044a999c19a984900999bf.setContent(html_920af5e3307d5c46459d2363056ea54d);
+            
+        
+
+        marker_b53dba73c33dd7df7c46bbd46ceacc05.bindPopup(popup_663aa5a6cc044a999c19a984900999bf)
+        ;
+
+        
+    
+    
+                marker_b53dba73c33dd7df7c46bbd46ceacc05.setIcon(div_icon_95d86d4a22f1a65d5b30815f55ff6f96);
+            
+    
+            ant_path_5420376de26d99f9298edf44e2e89686 = L.polyline.antPath(
+              [[23.3635, 50.4847], [23.10599042221177, 52.730152272455705]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_ab59931a1cb6d28bbadbff921a3ae5d0 = L.marker(
+                [35.0483, 33.0598],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_482ee3fc7409a1846c66a1dab473e960 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(119.52deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_4f91643844a8f884542d3abb1a8677f3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_03e3ab9a1f1e646758fa9654460165b0 = $(`<div id="html_03e3ab9a1f1e646758fa9654460165b0" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>MEA212</b><br>TIPO: Lebanon<br>VEL: 947 KM/H</div></div>`)[0];
+                popup_4f91643844a8f884542d3abb1a8677f3.setContent(html_03e3ab9a1f1e646758fa9654460165b0);
+            
+        
+
+        marker_ab59931a1cb6d28bbadbff921a3ae5d0.bindPopup(popup_4f91643844a8f884542d3abb1a8677f3)
+        ;
+
+        
+    
+    
+                marker_ab59931a1cb6d28bbadbff921a3ae5d0.setIcon(div_icon_482ee3fc7409a1846c66a1dab473e960);
+            
+    
+            ant_path_38cafe0cf5bc0377f31508caa391fb4b = L.polyline.antPath(
+              [[35.0483, 33.0598], [33.97850603068243, 35.2943954436328]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_66a9faeb87c24f81c8b1db1839993386 = L.marker(
+                [24.3105, 55.7638],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_94efdb00fda90ab651faaaf1cf1de9e6 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(24.39deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_231ae2af5e3f903e596a2071cfe03283 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_219e29ef13f1712f7de70701b1100dd3 = $(`<div id="html_219e29ef13f1712f7de70701b1100dd3" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>FDB5WB</b><br>TIPO: United Arab Emirates<br>VEL: 830 KM/H</div></div>`)[0];
+                popup_231ae2af5e3f903e596a2071cfe03283.setContent(html_219e29ef13f1712f7de70701b1100dd3);
+            
+        
+
+        marker_66a9faeb87c24f81c8b1db1839993386.bindPopup(popup_231ae2af5e3f903e596a2071cfe03283)
+        ;
+
+        
+    
+    
+                marker_66a9faeb87c24f81c8b1db1839993386.setIcon(div_icon_94efdb00fda90ab651faaaf1cf1de9e6);
+            
+    
+            ant_path_20108776e7c695083f2258771b821960 = L.polyline.antPath(
+              [[24.3105, 55.7638], [26.00692666329201, 56.62074057462071]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_0a87e35387772602086b9e9ce64f22bc = L.marker(
+                [23.2585, 50.7228],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_8a416de56aa7301765977d6c89bd570a = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(93.78deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_b8bc5469b9b62fb15f0d79386d731cd2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6d59f2142c0ce7cd927053fe877031e2 = $(`<div id="html_6d59f2142c0ce7cd927053fe877031e2" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ADY384</b><br>TIPO: United Arab Emirates<br>VEL: 954 KM/H</div></div>`)[0];
+                popup_b8bc5469b9b62fb15f0d79386d731cd2.setContent(html_6d59f2142c0ce7cd927053fe877031e2);
+            
+        
+
+        marker_0a87e35387772602086b9e9ce64f22bc.bindPopup(popup_b8bc5469b9b62fb15f0d79386d731cd2)
+        ;
+
+        
+    
+    
+                marker_0a87e35387772602086b9e9ce64f22bc.setIcon(div_icon_8a416de56aa7301765977d6c89bd570a);
+            
+    
+            ant_path_19771dbdf6694133e060921dd3561498 = L.polyline.antPath(
+              [[23.2585, 50.7228], [23.099970858366557, 53.049668752883974]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_0674afeb78d09574beeb5d4dcfae37d6 = L.marker(
+                [25.2268, 54.7],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_d70cc220e4e990a435fdbacdd3770906 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(264.37deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_e3e11ffacb242436a6936034904a4783 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3ce7d66bbfe4835753c653c5d1ed9b2a = $(`<div id="html_3ce7d66bbfe4835753c653c5d1ed9b2a" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>GFA509</b><br>TIPO: Bahrain<br>VEL: 642 KM/H</div></div>`)[0];
+                popup_e3e11ffacb242436a6936034904a4783.setContent(html_3ce7d66bbfe4835753c653c5d1ed9b2a);
+            
+        
+
+        marker_0674afeb78d09574beeb5d4dcfae37d6.bindPopup(popup_e3e11ffacb242436a6936034904a4783)
+        ;
+
+        
+    
+    
+                marker_0674afeb78d09574beeb5d4dcfae37d6.setIcon(div_icon_d70cc220e4e990a435fdbacdd3770906);
+            
+    
+            ant_path_167775ed32e9e3fcfe23663d49487fca = L.polyline.antPath(
+              [[25.2268, 54.7], [25.076731617541665, 53.11396865922822]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_990fe601807cf84d5ea23c5dfd021d26 = L.marker(
+                [24.1449, 49.1757],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_bfefe72dbfc30b01fd9f14ffa5739bea = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(147.21deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_fb3858e13552ad5d9dbb3aba1e748cc2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b3c70e71723c310b33f823ad35c45e07 = $(`<div id="html_b3c70e71723c310b33f823ad35c45e07" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>JZR3411</b><br>TIPO: Kuwait<br>VEL: 916 KM/H</div></div>`)[0];
+                popup_fb3858e13552ad5d9dbb3aba1e748cc2.setContent(html_b3c70e71723c310b33f823ad35c45e07);
+            
+        
+
+        marker_990fe601807cf84d5ea23c5dfd021d26.bindPopup(popup_fb3858e13552ad5d9dbb3aba1e748cc2)
+        ;
+
+        
+    
+    
+                marker_990fe601807cf84d5ea23c5dfd021d26.setIcon(div_icon_bfefe72dbfc30b01fd9f14ffa5739bea);
+            
+    
+            ant_path_dceade5780c071f0409ce245b762da49 = L.polyline.antPath(
+              [[24.1449, 49.1757], [22.408050210685573, 50.38253432654894]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_ed84b69b822456b4a6b3a7a2a93094df = L.marker(
+                [35.8896, 34.009],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_03a6b2594e9690c86f7c0d663fdfdc85 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(345.87deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_0ced104642bb99c96bcc86d832fe283d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b57eace78b4a767a17ac0d0fc379ce92 = $(`<div id="html_b57eace78b4a767a17ac0d0fc379ce92" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>RJA163</b><br>TIPO: Jordan<br>VEL: 796 KM/H</div></div>`)[0];
+                popup_0ced104642bb99c96bcc86d832fe283d.setContent(html_b57eace78b4a767a17ac0d0fc379ce92);
+            
+        
+
+        marker_ed84b69b822456b4a6b3a7a2a93094df.bindPopup(popup_0ced104642bb99c96bcc86d832fe283d)
+        ;
+
+        
+    
+    
+                marker_ed84b69b822456b4a6b3a7a2a93094df.setIcon(div_icon_03a6b2594e9690c86f7c0d663fdfdc85);
+            
+    
+            ant_path_ef2e89c0ea7bdb11695b952d6e6dc07f = L.polyline.antPath(
+              [[35.8896, 34.009], [37.62470644894455, 33.457193772441734]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_4120c6606f84612b3eca04bd268c10a7 = L.marker(
+                [32.9778, 33.4979],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_205636794fc18db43d04ea969aa04bcc = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(144.92deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_93148cdfe84c1b41f1687d3ace3b4791 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_811eece4aa0b4712143229ab32e5a2d4 = $(`<div id="html_811eece4aa0b4712143229ab32e5a2d4" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>RJA102</b><br>TIPO: Jordan<br>VEL: 867 KM/H</div></div>`)[0];
+                popup_93148cdfe84c1b41f1687d3ace3b4791.setContent(html_811eece4aa0b4712143229ab32e5a2d4);
+            
+        
+
+        marker_4120c6606f84612b3eca04bd268c10a7.bindPopup(popup_93148cdfe84c1b41f1687d3ace3b4791)
+        ;
+
+        
+    
+    
+                marker_4120c6606f84612b3eca04bd268c10a7.setIcon(div_icon_205636794fc18db43d04ea969aa04bcc);
+            
+    
+            ant_path_56f573f7f897e8451b8ef38e0ee97b03 = L.polyline.antPath(
+              [[32.9778, 33.4979], [31.376147526738063, 34.80958773351222]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_e3da8f17c2a74d370ccce1e5af55e8f5 = L.marker(
+                [31.9113, 35.1523],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_53d8e7423f4c393b1cf4faed0b7f52db = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(200.28deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_80a4567af2c317e9ec8e8f7b2a373100 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cf660011bc23f791907ebe185f075e93 = $(`<div id="html_cf660011bc23f791907ebe185f075e93" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ELY5468</b><br>TIPO: Lithuania<br>VEL: 363 KM/H</div></div>`)[0];
+                popup_80a4567af2c317e9ec8e8f7b2a373100.setContent(html_cf660011bc23f791907ebe185f075e93);
+            
+        
+
+        marker_e3da8f17c2a74d370ccce1e5af55e8f5.bindPopup(popup_80a4567af2c317e9ec8e8f7b2a373100)
+        ;
+
+        
+    
+    
+                marker_e3da8f17c2a74d370ccce1e5af55e8f5.setIcon(div_icon_53d8e7423f4c393b1cf4faed0b7f52db);
+            
+    
+            ant_path_e8b0ffb9b4cca9505bfca01b7a0d00e8 = L.polyline.antPath(
+              [[31.9113, 35.1523], [31.14474691380544, 34.82153932379174]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_0b8e6b4d6f5ffd1b46ddac1c798b12b8 = L.marker(
+                [23.5511, 55.8451],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_7c5c886cdd9c4e93aed30648d5d8b5c9 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(315.11deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_144580384f54bf81e0ecfb59f03ce95a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a4b032f2de2030916ebc43a7f2515ec5 = $(`<div id="html_a4b032f2de2030916ebc43a7f2515ec5" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>IGO78C</b><br>TIPO: India<br>VEL: 672 KM/H</div></div>`)[0];
+                popup_144580384f54bf81e0ecfb59f03ce95a.setContent(html_a4b032f2de2030916ebc43a7f2515ec5);
+            
+        
+
+        marker_0b8e6b4d6f5ffd1b46ddac1c798b12b8.bindPopup(popup_144580384f54bf81e0ecfb59f03ce95a)
+        ;
+
+        
+    
+    
+                marker_0b8e6b4d6f5ffd1b46ddac1c798b12b8.setIcon(div_icon_7c5c886cdd9c4e93aed30648d5d8b5c9);
+            
+    
+            ant_path_c724144824450a43ca1488ece9e85b14 = L.polyline.antPath(
+              [[23.5511, 55.8451], [24.616743624179044, 54.67262517513516]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_63b7bbfcca52ffa6370c4f28e1c7c2e2 = L.marker(
+                [35.1089, 33.7318],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_c32a7ec1a07b2ce6f58e89561d7a76b4 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(229.53deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_1c637f96670c2126607b929ff63318f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9538bf8e6ee6c7b35fb93ceea25def29 = $(`<div id="html_9538bf8e6ee6c7b35fb93ceea25def29" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>PGT1892</b><br>TIPO: Turkey<br>VEL: 431 KM/H</div></div>`)[0];
+                popup_1c637f96670c2126607b929ff63318f8.setContent(html_9538bf8e6ee6c7b35fb93ceea25def29);
+            
+        
+
+        marker_63b7bbfcca52ffa6370c4f28e1c7c2e2.bindPopup(popup_1c637f96670c2126607b929ff63318f8)
+        ;
+
+        
+    
+    
+                marker_63b7bbfcca52ffa6370c4f28e1c7c2e2.setIcon(div_icon_c32a7ec1a07b2ce6f58e89561d7a76b4);
+            
+    
+            ant_path_2b02e0f08bc9a189697625826e3ff77d = L.polyline.antPath(
+              [[35.1089, 33.7318], [34.47683808525625, 32.83779975997475]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_5817d2731b132e2c9e8e84ccf03a7378 = L.marker(
+                [24.1087, 57.0728],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_651a9660e78d01fe7d4c97842d29fc8a = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(164.99deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_0efba4df2d1d0a85caa5d20fb9901eb5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1e86a54b27e86e372692ba576f3291e9 = $(`<div id="html_1e86a54b27e86e372692ba576f3291e9" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>TLARU</b><br>TIPO: Central African Republic<br>VEL: 608 KM/H</div></div>`)[0];
+                popup_0efba4df2d1d0a85caa5d20fb9901eb5.setContent(html_1e86a54b27e86e372692ba576f3291e9);
+            
+        
+
+        marker_5817d2731b132e2c9e8e84ccf03a7378.bindPopup(popup_0efba4df2d1d0a85caa5d20fb9901eb5)
+        ;
+
+        
+    
+    
+                marker_5817d2731b132e2c9e8e84ccf03a7378.setIcon(div_icon_651a9660e78d01fe7d4c97842d29fc8a);
+            
+    
+            ant_path_a6bd4ebb602bc3125489abe3bd82a9cf = L.polyline.antPath(
+              [[24.1087, 57.0728], [22.78827750302748, 57.45665762462341]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_08d00c9862b35718ebb94f61b3820b18 = L.marker(
+                [24.7213, 56.7378],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_97d4c8a7b6abacddbf6420ad52ed0725 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(311.51deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_333e22a3ad25d9288554753ecff038f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4c8973b20a0318b50cf690e1b4316b90 = $(`<div id="html_4c8973b20a0318b50cf690e1b4316b90" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>OMS245</b><br>TIPO: Oman<br>VEL: 623 KM/H</div></div>`)[0];
+                popup_333e22a3ad25d9288554753ecff038f8.setContent(html_4c8973b20a0318b50cf690e1b4316b90);
+            
+        
+
+        marker_08d00c9862b35718ebb94f61b3820b18.bindPopup(popup_333e22a3ad25d9288554753ecff038f8)
+        ;
+
+        
+    
+    
+                marker_08d00c9862b35718ebb94f61b3820b18.setIcon(div_icon_97d4c8a7b6abacddbf6420ad52ed0725);
+            
+    
+            ant_path_212d269906fd42aa796e742b8fa8ba1b = L.polyline.antPath(
+              [[24.7213, 56.7378], [25.64539390777086, 55.573956808159515]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_40bc2da36cd3416708c3df485bd508b5 = L.marker(
+                [26.3209, 50.0649],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_48b2b0c6c989c2f6e5be1abf92eacc75 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(268.77deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_f839ebe58b87a83d2177a26cc42a571a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d667a32952beed693fb12dff8d7ff793 = $(`<div id="html_d667a32952beed693fb12dff8d7ff793" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>GFA173</b><br>TIPO: Bahrain<br>VEL: 602 KM/H</div></div>`)[0];
+                popup_f839ebe58b87a83d2177a26cc42a571a.setContent(html_d667a32952beed693fb12dff8d7ff793);
+            
+        
+
+        marker_40bc2da36cd3416708c3df485bd508b5.bindPopup(popup_f839ebe58b87a83d2177a26cc42a571a)
+        ;
+
+        
+    
+    
+                marker_40bc2da36cd3416708c3df485bd508b5.setIcon(div_icon_48b2b0c6c989c2f6e5be1abf92eacc75);
+            
+    
+            ant_path_8404117ceb1b4217806a979a5fd2ba91 = L.polyline.antPath(
+              [[26.3209, 50.0649], [26.283945006124416, 48.55559283514424]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_740f5a558b95bba05f5a347b239ce789 = L.marker(
+                [23.3556, 56.9522],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_d67d4fb233422463a3892cbaf13936e4 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(80.07deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_cf85a3e0a5a01db3afbae15aee173ed6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f7f06a26459fffab6431e5e2a67be8c2 = $(`<div id="html_f7f06a26459fffab6431e5e2a67be8c2" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>VGG208</b><br>TIPO: United Arab Emirates<br>VEL: 891 KM/H</div></div>`)[0];
+                popup_cf85a3e0a5a01db3afbae15aee173ed6.setContent(html_f7f06a26459fffab6431e5e2a67be8c2);
+            
+        
+
+        marker_740f5a558b95bba05f5a347b239ce789.bindPopup(popup_cf85a3e0a5a01db3afbae15aee173ed6)
+        ;
+
+        
+    
+    
+                marker_740f5a558b95bba05f5a347b239ce789.setIcon(div_icon_d67d4fb233422463a3892cbaf13936e4);
+            
+    
+            ant_path_9dc5457e228de03c3930322dccc92cd7 = L.polyline.antPath(
+              [[23.3556, 56.9522], [23.68634769704385, 59.107539628960616]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_6e478875895c1747090dbbd2ff6b47dc = L.marker(
+                [25.2, 55.686],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_9fc91ad75a3e241602e93c0bdd449afc = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(230.81deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_5933f30e6930ba82baef43357692875e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b10d54cf4e55c0fc63d255473ab6fc7 = $(`<div id="html_3b10d54cf4e55c0fc63d255473ab6fc7" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>R33520</b><br>TIPO: United States<br>VEL: 155 KM/H</div></div>`)[0];
+                popup_5933f30e6930ba82baef43357692875e.setContent(html_3b10d54cf4e55c0fc63d255473ab6fc7);
+            
+        
+
+        marker_6e478875895c1747090dbbd2ff6b47dc.bindPopup(popup_5933f30e6930ba82baef43357692875e)
+        ;
+
+        
+    
+    
+                marker_6e478875895c1747090dbbd2ff6b47dc.setIcon(div_icon_9fc91ad75a3e241602e93c0bdd449afc);
+            
+    
+            ant_path_c22e749b0c4aa4d4f0ae669fbd544823 = L.polyline.antPath(
+              [[25.2, 55.686], [24.979010503207785, 55.387379133048064]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_ecf65c4b6a905ff7968eb61a4d69e5f8 = L.marker(
+                [31.1604, 33.1044],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_74cbb9b5c29c1fc04560120ac059dadb = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(329.68deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_c63f9cd9f210ecfd256a108ac8bd85ee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_694d2d6053c411b5ffd6edab11834dbc = $(`<div id="html_694d2d6053c411b5ffd6edab11834dbc" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>NMA436</b><br>TIPO: Egypt<br>VEL: 796 KM/H</div></div>`)[0];
+                popup_c63f9cd9f210ecfd256a108ac8bd85ee.setContent(html_694d2d6053c411b5ffd6edab11834dbc);
+            
+        
+
+        marker_ecf65c4b6a905ff7968eb61a4d69e5f8.bindPopup(popup_c63f9cd9f210ecfd256a108ac8bd85ee)
+        ;
+
+        
+    
+    
+                marker_ecf65c4b6a905ff7968eb61a4d69e5f8.setIcon(div_icon_74cbb9b5c29c1fc04560120ac059dadb);
+            
+    
+            ant_path_0c2a2c9c95207cedb90bf5399deeb43b = L.polyline.antPath(
+              [[31.1604, 33.1044], [32.70080827780386, 32.03088224216767]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_dace4bf10a07b74f8f486fc32f725fc8 = L.marker(
+                [29.1971, 34.1071],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_3e66ea8a11e173243875d5c49e36fd96 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(288.3deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_2e6ce7322fe0c47754757c6911cf6f63 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9ceb73225e26e0e6dd0a42fd486cc1ab = $(`<div id="html_9ceb73225e26e0e6dd0a42fd486cc1ab" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>RBG316</b><br>TIPO: Egypt<br>VEL: 726 KM/H</div></div>`)[0];
+                popup_2e6ce7322fe0c47754757c6911cf6f63.setContent(html_9ceb73225e26e0e6dd0a42fd486cc1ab);
+            
+        
+
+        marker_dace4bf10a07b74f8f486fc32f725fc8.bindPopup(popup_2e6ce7322fe0c47754757c6911cf6f63)
+        ;
+
+        
+    
+    
+                marker_dace4bf10a07b74f8f486fc32f725fc8.setIcon(div_icon_3e66ea8a11e173243875d5c49e36fd96);
+            
+    
+            ant_path_e39755cd3d1e81234ac85e29806b693c = L.polyline.antPath(
+              [[29.1971, 34.1071], [29.697529302624655, 32.32394978570874]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_701218a82fb306b120db6241e0cf1c6d = L.marker(
+                [23.0562, 57.7701],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_8276719c1fcbdb62e9f42b415a805a7e = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(116.23deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_729da2cf4bb109c76d89aef5ed1200ea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7573ffcbe234698eb06ea1127504ee80 = $(`<div id="html_7573ffcbe234698eb06ea1127504ee80" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>VJT274</b><br>TIPO: Malta<br>VEL: 989 KM/H</div></div>`)[0];
+                popup_729da2cf4bb109c76d89aef5ed1200ea.setContent(html_7573ffcbe234698eb06ea1127504ee80);
+            
+        
+
+        marker_701218a82fb306b120db6241e0cf1c6d.bindPopup(popup_729da2cf4bb109c76d89aef5ed1200ea)
+        ;
+
+        
+    
+    
+                marker_701218a82fb306b120db6241e0cf1c6d.setIcon(div_icon_8276719c1fcbdb62e9f42b415a805a7e);
+            
+    
+            ant_path_81faa0585ddc6ee671ae325d6c7cab63 = L.polyline.antPath(
+              [[23.0562, 57.7701], [22.05904458677153, 59.92203963039765]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_9d5c532de3b51b5f451a96fa94a61626 = L.marker(
+                [33.6677, 33.8204],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_a2cf79144d1185f02684250165f0b6e9 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(171.94deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_3f0cc2bd526ee4ab5c157aede609b7ad = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cf3df1af70d985381ec2867718f82cc1 = $(`<div id="html_cf3df1af70d985381ec2867718f82cc1" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>ICL606</b><br>TIPO: Malta<br>VEL: 832 KM/H</div></div>`)[0];
+                popup_3f0cc2bd526ee4ab5c157aede609b7ad.setContent(html_cf3df1af70d985381ec2867718f82cc1);
+            
+        
+
+        marker_9d5c532de3b51b5f451a96fa94a61626.bindPopup(popup_3f0cc2bd526ee4ab5c157aede609b7ad)
+        ;
+
+        
+    
+    
+                marker_9d5c532de3b51b5f451a96fa94a61626.setIcon(div_icon_a2cf79144d1185f02684250165f0b6e9);
+            
+    
+            ant_path_4a6755b9b7352e9441b29fa2fa0af55c = L.polyline.antPath(
+              [[33.6677, 33.8204], [31.81441110248675, 34.12912497775408]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_e454a0ec9228cbe600df92796d1ad532 = L.marker(
+                [29.6447, 33.1791],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_d0d6c604ce526d1c8d02ebc645ad833c = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(97.88deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_0ef54ad0f58175b814eede76de7ad557 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cf53654364d65989cd910729ecb02151 = $(`<div id="html_cf53654364d65989cd910729ecb02151" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>MSR701</b><br>TIPO: Egypt<br>VEL: 918 KM/H</div></div>`)[0];
+                popup_0ef54ad0f58175b814eede76de7ad557.setContent(html_cf53654364d65989cd910729ecb02151);
+            
+        
+
+        marker_e454a0ec9228cbe600df92796d1ad532.bindPopup(popup_0ef54ad0f58175b814eede76de7ad557)
+        ;
+
+        
+    
+    
+                marker_e454a0ec9228cbe600df92796d1ad532.setIcon(div_icon_d0d6c604ce526d1c8d02ebc645ad833c);
+            
+    
+            ant_path_3a3bae05857e15f7c010217d37bbf9df = L.polyline.antPath(
+              [[29.6447, 33.1791], [29.341099422726863, 35.52456368051924]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var marker_56f1247d73cd8bb8f09da99a4beb01ef = L.marker(
+                [35.5744, 34.8305],
+                {
+}
+            ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+    
+            var div_icon_f3372d03202a3344acc7561c0b8d2aac = L.divIcon({
+  "html": "\n            \u003cdiv style=\"transform: rotate(297.5deg); width: 24px; height: 24px; margin-left: -12px; margin-top: -12px; transform-origin: center;\"\u003e\n                \u003csvg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"\u003e\n                  \u003cpath fill=\"#EF4444\" stroke=\"#FFFFFF\" stroke-width=\"0.8\" d=\"M21,16V14L13,9V3.5A1.5,1.5 0 0,0 11.5,2A1.5,1.5 0 0,0 10,3.5V9L2,14V16L10,13.5V19L8,20.5V22L11.5,21L15,22V20.5L13,19V13.5L21,16Z\"/\u003e\n                \u003c/svg\u003e\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+        var popup_d2edc776bc6b54f5c0fb9b7d5b2a8c58 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ee0f39f46e7959ffd4947fde86d9ff19 = $(`<div id="html_ee0f39f46e7959ffd4947fde86d9ff19" style="width: 100.0%; height: 100.0%;"><div style='font-family: monospace; font-size: 11px;'><b>KNE299</b><br>TIPO: Saudi Arabia<br>VEL: 814 KM/H</div></div>`)[0];
+                popup_d2edc776bc6b54f5c0fb9b7d5b2a8c58.setContent(html_ee0f39f46e7959ffd4947fde86d9ff19);
+            
+        
+
+        marker_56f1247d73cd8bb8f09da99a4beb01ef.bindPopup(popup_d2edc776bc6b54f5c0fb9b7d5b2a8c58)
+        ;
+
+        
+    
+    
+                marker_56f1247d73cd8bb8f09da99a4beb01ef.setIcon(div_icon_f3372d03202a3344acc7561c0b8d2aac);
+            
+    
+            ant_path_32071aa46e79410e7d2e9802f99f84c6 = L.polyline.antPath(
+              [[35.5744, 34.8305], [36.4030018080265, 32.812812424511385]],
+              {
+  "stroke": true,
+  "color": "#f8a5a5",
+  "weight": 2,
+  "opacity": 0.3,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#f8a5a5",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 600,
+  "pulseColor": "#EF4444",
+}
+        ).addTo(map_6f35bb647dacafaea2cbb833c5e7adb4);
+        
+</script>
+</html>

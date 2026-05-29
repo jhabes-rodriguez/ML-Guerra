@@ -1,0 +1,108 @@
+{
+  "best_model": "Logistic Regression",
+  "best_threshold": 0.30000000000000004,
+  "results": {
+    "Logistic Regression": {
+      "accuracy": 0.4706,
+      "balanced_accuracy": 0.5966,
+      "precision": 0.2647,
+      "recall": 0.8182,
+      "f1": 0.4,
+      "cv_f1_mean": 0.2407,
+      "cv_f1_std": 0.2045,
+      "threshold": 0.3
+    },
+    "Naive Bayes": {
+      "accuracy": 0.4118,
+      "balanced_accuracy": 0.5261,
+      "precision": 0.2286,
+      "recall": 0.7273,
+      "f1": 0.3478,
+      "cv_f1_mean": 0.1907,
+      "cv_f1_std": 0.1926,
+      "threshold": 0.1
+    },
+    "KNN (k=5)": {
+      "accuracy": 0.3529,
+      "balanced_accuracy": 0.4886,
+      "precision": 0.2105,
+      "recall": 0.7273,
+      "f1": 0.3265,
+      "cv_f1_mean": 0.2333,
+      "cv_f1_std": 0.2228,
+      "threshold": 0.1
+    },
+    "Random Forest": {
+      "accuracy": 0.2157,
+      "balanced_accuracy": 0.5,
+      "precision": 0.2157,
+      "recall": 1.0,
+      "f1": 0.3548,
+      "cv_f1_mean": 0.2778,
+      "cv_f1_std": 0.2079,
+      "threshold": 0.1
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.3725,
+      "balanced_accuracy": 0.5341,
+      "precision": 0.2308,
+      "recall": 0.8182,
+      "f1": 0.36,
+      "cv_f1_mean": 0.1429,
+      "cv_f1_std": 0.1166,
+      "threshold": 0.1
+    },
+    "Hist Gradient Boosting": {
+      "accuracy": 0.549,
+      "balanced_accuracy": 0.4818,
+      "precision": 0.2,
+      "recall": 0.3636,
+      "f1": 0.2581,
+      "cv_f1_mean": 0.2794,
+      "cv_f1_std": 0.2335,
+      "threshold": 0.2
+    },
+    "XGBoost": {
+      "accuracy": 0.5098,
+      "balanced_accuracy": 0.5557,
+      "precision": 0.25,
+      "recall": 0.6364,
+      "f1": 0.359,
+      "cv_f1_mean": 0.1961,
+      "cv_f1_std": 0.2773,
+      "threshold": 0.15
+    }
+  },
+  "feature_cols": [
+    "gdelt_tone_iran_israel",
+    "gdelt_vol_conflict_attack",
+    "gdelt_vol_iran_israel",
+    "gdelt_vol_maritime",
+    "rss_news_count",
+    "mentions_iran",
+    "mentions_israel",
+    "mentions_attack",
+    "prev_cat_Advisory",
+    "prev_cat_Attack",
+    "prev_cat_Hijack",
+    "prev_cat_Suspicious Activity",
+    "prev_day_incidents",
+    "rolling_3d_incidents",
+    "rolling_7d_incidents",
+    "day_of_week",
+    "is_weekend"
+  ],
+  "dataset_info": {
+    "total_samples": 203,
+    "positive_samples": 39,
+    "negative_samples": 164,
+    "num_features": 17,
+    "train_size": 152,
+    "test_size": 51,
+    "split_type": "temporal (75/25) con balanceo SMOTE/Pandas",
+    "removed_features": [
+      "planes_detected",
+      "num_countries"
+    ]
+  }
+}

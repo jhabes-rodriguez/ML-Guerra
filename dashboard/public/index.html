@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inteligencia Marítima — Análisis Regional OSINT</title>
+    <meta name="description" content="Sistema de inteligencia multifuente para análisis y predicción de incidentes marítimos en Medio Oriente usando OSINT y Machine Learning.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Three.js, Tween.js, Chart.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tween.js/18.6.4/tween.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- Ambient Background -->
+    <div class="ambient-bg"></div>
+    <div class="grain-overlay"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="main-header">
+        <div class="navbar__brand">
+            <div class="navbar__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <span class="navbar__name">Intel Marítima</span>
+        </div>
+        
+        <div class="navbar__links" id="header-nav-list">
+            <a href="#hero" class="navbar__link active" data-section="0" id="nav-overview">Resumen</a>
+            <a href="#regions" class="navbar__link" data-section="1" id="nav-suez">Regiones</a>
+            <a href="#simulator" class="navbar__link" data-section="2" id="nav-simulator">Simulador</a>
+            <a href="#analytics" class="navbar__link" data-section="3" id="nav-analytics">Analítica</a>
+            <a href="#methodology" class="navbar__link" data-section="4" id="nav-docs">Metodología</a>
+        </div>
+
+        <div class="navbar__right">
+            <div class="navbar__status">
+                <span class="status-dot"></span>
+                <span class="status-label">EN VIVO</span>
+            </div>
+            <span class="navbar__clock" id="system-time">UTC 00:00:00</span>
+        </div>
+    </nav>
+
+    <!-- Red Alert Overlay -->
+    <div class="alert-overlay" id="red-alert-overlay">
+        <div class="alert-overlay__box">
+            <div class="alert-icon">⚠️</div>
+            <h2>NIVEL DE AMENAZA: CRÍTICO</h2>
+            <p>El clasificador Naive Bayes ha detectado una alta probabilidad de incidente marítimo en los corredores de tránsito de Medio Oriente.</p>
+        </div>
+    </div>
+
+    <!-- Main Page Content -->
+    <main class="page">
+
+        <!-- ===================== HERO SECTION ===================== -->
+        <section class="hero" id="hero">
+            <div class="hero__content">
+                <span class="hero__badge">Sistema de Inteligencia OSINT</span>
+                <h1 class="hero__title">Análisis<br><span class="gradient-text">Situacional Marítimo</span></h1>
+                <p class="hero__description">
+                    Fusión de inteligencia en tiempo real desde telemetría abierta de radares (OpenSky),
+                    alertas oficiales de piratería marítima (UKMTO), medios de comunicación globales (GDELT) y noticias RSS semánticas
+                    en un flujo predictivo integrado con Machine Learning.
+                </p>
+                
+                <div class="hero__metrics">
+                    <div class="metric">
+                        <span class="metric__value" id="kpi-days">203</span>
+                        <span class="metric__label">Muestras</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric">
+                        <span class="metric__value metric__value--danger" id="kpi-rate">19.2%</span>
+                        <span class="metric__label">Tasa de Incidentes</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric">
+                        <span class="metric__value metric__value--accent">24H</span>
+                        <span class="metric__label">Ventana Predictiva</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric">
+                        <span class="metric__value metric__value--blue">NB</span>
+                        <span class="metric__label">Naive Bayes</span>
+                    </div>
+                </div>
+
+                <a href="#regions" class="hero__cta">
+                    Explorar Inteligencia Regional
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg>
+                </a>
+            </div>
+            <div class="hero__globe">
+                <canvas id="webgl-canvas"></canvas>
+            </div>
+        </section>
+
+        <!-- ===================== REGIONS SECTION ===================== -->
+        <section class="section-block" id="regions">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Corredores Estratégicos</span>
+                    <h2 class="section-title">Inteligencia Regional</h2>
+                    <p class="section-subtitle">Tres puntos críticos de estrangulamiento marítimo bajo monitoreo OSINT continuo</p>
+                </div>
+
+                <div class="regions-grid">
+                    <!-- Suez -->
+                    <article class="region-card" id="section-suez">
+                        <div class="region-card__accent region-card__accent--blue"></div>
+                        <div class="region-card__header">
+                            <span class="region-card__sector">Sector Alpha</span>
+                            <span class="region-card__coords">27.0°N, 34.0°E</span>
+                        </div>
+                        <h3 class="region-card__title">Canal de Suez & Mar Rojo</h3>
+                        <p class="region-card__text">
+                            El Canal de Suez canaliza aproximadamente el 12% del comercio global. Esta garganta estratégica conecta
+                            el Mar Mediterráneo con el Océano Índico. Integración de GDELT extrae diariamente el volumen de noticias geopolíticas.
+                        </p>
+                        <div class="region-card__stats">
+                            <div class="stat-row">
+                                <span>Sensibilidad al Conflicto</span>
+                                <span class="stat-val stat-val--blue">Alta (GDELT)</span>
+                            </div>
+                            <div class="stat-row">
+                                <span>Densidad Comercial</span>
+                                <span class="stat-val">18.5 V/Hr</span>
+                            </div>
+                            <div class="stat-row">
+                                <span>Rango de Volumen GDELT</span>
+                                <span class="stat-val stat-val--amber">0.12 — 4.88</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Bab-el-Mandeb -->
+                    <article class="region-card" id="section-aden">
+                        <div class="region-card__accent region-card__accent--red"></div>
+                        <div class="region-card__header">
+                            <span class="region-card__sector">Sector Bravo</span>
+                            <span class="region-card__coords">11.5°N, 43.0°E</span>
+                        </div>
+                        <h3 class="region-card__title">Estrecho de Bab-el-Mandeb</h3>
+                        <p class="region-card__text">
+                            Conocido como "la Puerta de las Lamentaciones", separa Yemen de Yibuti y Eritrea.
+                            Mayor número de incidentes de categoría Hijack y abordajes ilegales de piratería.
+                        </p>
+                        <div class="region-card__stats">
+                            <div class="stat-row">
+                                <span>Secuestros Históricos</span>
+                                <span class="stat-val stat-val--red">Predominante</span>
+                            </div>
+                            <div class="stat-row">
+                                <span>Escolta Militar</span>
+                                <span class="stat-val stat-val--green">OTAN/UE</span>
+                            </div>
+                            <div class="stat-row">
+                                <span>Sensibilidad del Sistema</span>
+                                <span class="stat-val stat-val--green">100% Alertas</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Hormuz -->
+                    <article class="region-card" id="section-hormuz">
+                        <div class="region-card__accent region-card__accent--amber"></div>
+                        <div class="region-card__header">
+                            <span class="region-card__sector">Sector Charlie</span>
+                            <span class="region-card__coords">26.5°N, 56.5°E</span>
+                        </div>
+                        <h3 class="region-card__title">Estrecho de Ormuz</h3>
+                        <p class="region-card__text">
+                            Punto de tránsito petrolero más importante del mundo — un tercio del crudo marítimo global.
+                            Mayor frecuencia de ataques con misiles, lanchas IRGC y drones suicidas.
+                        </p>
+                        <div class="region-card__stats">
+                            <div class="stat-row">
+                                <span>Amenaza Común</span>
+                                <span class="stat-val stat-val--red">Drones y Minas</span>
+                            </div>
+                            <div class="stat-row">
+                                <span>Impacto Energético</span>
+                                <span class="stat-val stat-val--amber">Crítico</span>
+                            </div>
+                            <div class="stat-row">
+                                <span>Telemetría Aérea</span>
+                                <span class="stat-val stat-val--blue">Muy Densa</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== SIMULATOR SECTION ===================== -->
+        <section class="section-block section-block--dark" id="simulator">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Motor de Clasificación de ML</span>
+                    <h2 class="section-title">Simulador Predictivo</h2>
+                    <p class="section-subtitle">Configura los parámetros de inteligencia OSINT para calcular el riesgo de ataque marítimo hoy</p>
+                </div>
+
+                <!-- Presets Row -->
+                <div class="presets-bar">
+                    <span class="presets-bar__label">Preajustes Rápidos:</span>
+                    <div class="presets-bar__buttons">
+                        <button type="button" class="preset-chip" id="preset-calm">🟢 Aguas Tranquilas</button>
+                        <button type="button" class="preset-chip" id="preset-tension">🟡 Tensión</button>
+                        <button type="button" class="preset-chip" id="preset-crisis">🟠 Crisis de Ormuz</button>
+                        <button type="button" class="preset-chip" id="preset-sabotage">🔴 Sabotaje Máximo</button>
+                    </div>
+                </div>
+
+                <div class="simulator-layout">
+                    <!-- Input Controls -->
+                    <div class="sim-controls">
+                        <form id="simulator-form" onsubmit="return false;">
+                            <div class="controls-grid">
+                                <div class="input-group">
+                                    <label for="prev_day_incidents">
+                                        Incidentes de Ayer
+                                        <span class="val-display" id="val-prev_day_incidents">0</span>
+                                    </label>
+                                    <input type="range" id="prev_day_incidents" name="prev_day_incidents" min="0" max="8" value="0">
+                                </div>
+                                <div class="input-group">
+                                    <label for="rolling_7d_incidents">
+                                        Promedio de 7 Días
+                                        <span class="val-display" id="val-rolling_7d_incidents">0.0</span>
+                                    </label>
+                                    <input type="range" id="rolling_7d_incidents" name="rolling_7d_incidents" min="0" max="5" step="0.1" value="0.0">
+                                </div>
+                                <div class="input-group">
+                                    <label for="gdelt_vol_conflict_attack">
+                                        Volumen de Conflicto GDELT
+                                        <span class="val-display" id="val-gdelt_vol_conflict_attack">0.10%</span>
+                                    </label>
+                                    <input type="range" id="gdelt_vol_conflict_attack" name="gdelt_vol_conflict_attack" min="0.0" max="6.0" step="0.05" value="0.10">
+                                </div>
+                                <div class="input-group">
+                                    <label for="gdelt_tone_iran_israel">
+                                        Tono Irán-Israel GDELT
+                                        <span class="val-display" id="val-gdelt_tone_iran_israel">0.0</span>
+                                    </label>
+                                    <input type="range" id="gdelt_tone_iran_israel" name="gdelt_tone_iran_israel" min="-10.0" max="10.0" step="0.2" value="0.0">
+                                </div>
+                                <div class="input-group">
+                                    <label for="rss_news_count">
+                                        Noticias Geopolíticas RSS
+                                        <span class="val-display" id="val-rss_news_count">5</span>
+                                    </label>
+                                    <input type="range" id="rss_news_count" name="rss_news_count" min="0" max="80" value="5">
+                                </div>
+                                <div class="input-group">
+                                    <label for="mentions_attack">
+                                        Menciones de Ataque en Medios
+                                        <span class="val-display" id="val-mentions_attack">0.0</span>
+                                    </label>
+                                    <input type="range" id="mentions_attack" name="mentions_attack" min="0" max="10" step="0.2" value="0.0">
+                                </div>
+                                <div class="input-group">
+                                    <label for="mentions_iran">
+                                        Menciones a Irán en Medios
+                                        <span class="val-display" id="val-mentions_iran">0.0</span>
+                                    </label>
+                                    <input type="range" id="mentions_iran" name="mentions_iran" min="0" max="10" step="0.2" value="0.0">
+                                </div>
+                                <div class="input-group">
+                                    <label for="prev_category">Categoría del Incidente de Ayer</label>
+                                    <select id="prev_category" name="prev_category">
+                                        <option value="None">Ninguno / Sin Reportes</option>
+                                        <option value="Attack">Ataque</option>
+                                        <option value="Hijack">Secuestro / Abordaje</option>
+                                        <option value="Suspicious Activity">Actividad Sospechosa</option>
+                                        <option value="Advisory">Aviso de Advertencia</option>
+                                    </select>
+                                </div>
+                                <div class="input-group">
+                                    <label for="day_of_week">Día de la Semana</label>
+                                    <select id="day_of_week" name="day_of_week">
+                                        <option value="0">Lunes</option>
+                                        <option value="1">Martes</option>
+                                        <option value="2">Miércoles</option>
+                                        <option value="3">Jueves</option>
+                                        <option value="4">Viernes</option>
+                                        <option value="5">Sábado</option>
+                                        <option value="6">Domingo</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </form>
+
+                        <button class="btn-run" id="run-simulation-btn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            Ejecutar Simulación Táctica
+                        </button>
+                    </div>
+
+                    <!-- Results Panel -->
+                    <div class="sim-results" id="sim-result-box">
+                        <div class="results-header">
+                            <span class="results-header__label">Situación Clasificada</span>
+                            <div class="threat-badge" id="threat-indicator-circle">
+                                <span id="threat-level-letter">BAJO</span>
+                            </div>
+                        </div>
+                        <h3 class="results-verdict" id="result-threat-text">DESPEJADO — Riesgo Mínimo</h3>
+                        <div class="progress-track">
+                            <div class="progress-fill" id="result-progress-fill"></div>
+                        </div>
+                        <div class="results-prob">
+                            Probabilidad de Ataque: <strong id="result-prob-val">0.0%</strong>
+                        </div>
+                        <div class="results-advice" id="result-rec-text">
+                            Ajusta los parámetros OSINT y ejecuta la simulación para obtener una evaluación táctica en tiempo real.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== ANALYTICS SECTION ===================== -->
+        <section class="section-block" id="analytics">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Base de Datos de Inteligencia</span>
+                    <h2 class="section-title">Analítica de Datos y EDA</h2>
+                    <p class="section-subtitle">Análisis exploratorio de la línea de tiempo integrada — 203 días de datos de escalada regional</p>
+                </div>
+
+                <div class="analytics-wrapper">
+                    <div class="chart-toggle">
+                        <button class="chart-toggle__btn active" id="btn-chart-incidents">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                            Historial de Incidentes
+                        </button>
+                        <button class="chart-toggle__btn" id="btn-chart-gdelt">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+                            Volumen GDELT vs RSS
+                        </button>
+                        <button class="chart-toggle__btn" id="btn-chart-tone">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h3L9 3l6 18 3-9h3"/></svg>
+                            Tono Geopolítico Irán-Israel
+                        </button>
+                        <button class="chart-toggle__btn" id="btn-chart-mentions">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                            Menciones en Medios
+                        </button>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="tactical-chart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== METHODOLOGY SECTION ===================== -->
+        <section class="section-block section-block--dark" id="methodology">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Documentación de Investigación</span>
+                    <h2 class="section-title">Metodología y Límites Predictivos</h2>
+                    <p class="section-subtitle">Machine Learning 1 — Universidad Externado de Colombia</p>
+                </div>
+
+                <div class="methodology-grid">
+                    <div class="method-card">
+                        <div class="method-card__number">01</div>
+                        <h3>Pregunta Analítica</h3>
+                        <p>¿Es factible predecir la ocurrencia diaria de incidentes de seguridad marítima en zonas de alta fricción del Medio Oriente combinando telemetría de radares abiertos (OpenSky), volumen de noticias de ataques en medios masivos globales (GDELT), e historial de piratería oficial (UKMTO)?</p>
+                    </div>
+                    <div class="method-card">
+                        <div class="method-card__number">02</div>
+                        <h3>Descarte de Datos OpenSky</h3>
+                        <p>Los datos de densidad de aviación comercial recuperados por la API de OpenSky arrojaron que solo un día calendario contaba con telemetría robusta. Introducir esta columna representaba ruido estadístico, por lo que fueron descartados de las características predictivas.</p>
+                    </div>
+                    <div class="method-card">
+                        <div class="method-card__number">03</div>
+                        <h3>Score F1 y Umbral</h3>
+                        <p>Para aplicaciones de alta seguridad, un falso negativo es catastrófico. El clasificador Naive Bayes optimizado con un umbral sensible de 0.35 prioriza alertar sobre cualquier posible amenaza antes de omitir un ataque verdadero.</p>
+                    </div>
+                </div>
+
+                <div class="footer-bar">
+                    <span>Universidad Externado de Colombia — Ciencia de Datos</span>
+                    <span>Mayo 2026</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
